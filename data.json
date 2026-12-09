@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T04:30:04.505Z",
+  "generatedAt": "2026-12-09T14:45:02.100Z",
   "halfLifeDays": 730,
   "games": {
     "ssq": {
@@ -3710,100 +3710,118 @@
       "source": "webapi.sporttery.cn 体彩官方历史开奖接口（分页抓取，单页上限 100 期）",
       "count": 200,
       "latest": {
-        "period": "26140",
-        "date": "2026-12-07",
+        "period": "26141",
+        "date": "2026-12-09",
         "red": [
+          1,
           2,
-          4,
-          12,
+          6,
           18,
-          27
+          34
         ],
         "blue": [
-          5,
-          12
+          8,
+          11
         ],
-        "pool": 725658374.6,
+        "pool": 782482026.32,
         "sales": 0,
-        "winners": "一等奖 8 注"
+        "winners": "一等奖 1 注"
       },
-      "poolYi": 7.26,
-      "winners": "一等奖 8 注",
+      "poolYi": 7.82,
+      "winners": "一等奖 1 注",
       "hotRed": [
         {
           "n": 26,
-          "weighted": 32.774,
+          "weighted": 32.712,
           "count": 41,
           "last": "2026-11-30"
         },
         {
           "n": 10,
-          "weighted": 29.385,
+          "weighted": 29.329,
           "count": 36,
           "last": "2026-11-30"
         },
         {
           "n": 13,
-          "weighted": 29.27,
+          "weighted": 29.215,
           "count": 37,
           "last": "2026-12-05"
         },
         {
           "n": 3,
-          "weighted": 28.915,
+          "weighted": 28.86,
           "count": 36,
           "last": "2026-12-05"
         },
         {
           "n": 14,
-          "weighted": 27.666,
+          "weighted": 27.613,
           "count": 34,
           "last": "2026-11-11"
         },
         {
           "n": 12,
-          "weighted": 27.293,
+          "weighted": 27.241,
           "count": 33,
           "last": "2026-12-07"
         },
         {
           "n": 9,
-          "weighted": 26.864,
+          "weighted": 26.813,
           "count": 35,
           "last": "2026-11-18"
         },
         {
+          "n": 6,
+          "weighted": 26.338,
+          "count": 32,
+          "last": "2026-12-09"
+        },
+        {
+          "n": 2,
+          "weighted": 25.995,
+          "count": 32,
+          "last": "2026-12-09"
+        },
+        {
           "n": 29,
-          "weighted": 25.839,
+          "weighted": 25.79,
           "count": 32,
           "last": "2026-12-05"
         },
         {
-          "n": 6,
-          "weighted": 25.386,
-          "count": 31,
-          "last": "2026-12-02"
-        },
-        {
-          "n": 2,
-          "weighted": 25.043,
-          "count": 31,
-          "last": "2026-12-07"
-        },
-        {
           "n": 18,
-          "weighted": 24.429,
-          "count": 30,
-          "last": "2026-12-07"
+          "weighted": 25.382,
+          "count": 31,
+          "last": "2026-12-09"
         },
         {
           "n": 5,
-          "weighted": 23.646,
+          "weighted": 23.601,
           "count": 30,
           "last": "2026-12-02"
         }
       ],
       "draws": [
+        {
+          "period": "26141",
+          "date": "2026-12-09",
+          "red": [
+            1,
+            2,
+            6,
+            18,
+            34
+          ],
+          "blue": [
+            8,
+            11
+          ],
+          "pool": 782482026.32,
+          "sales": 0,
+          "winners": "一等奖 1 注"
+        },
         {
           "period": "26140",
           "date": "2026-12-07",
@@ -7385,24 +7403,6 @@
           "pool": 1153953579.37,
           "sales": 0,
           "winners": "一等奖 14 注"
-        },
-        {
-          "period": "25091",
-          "date": "2025-08-11",
-          "red": [
-            1,
-            19,
-            22,
-            25,
-            27
-          ],
-          "blue": [
-            3,
-            10
-          ],
-          "pool": 1254338103.41,
-          "sales": 0,
-          "winners": "一等奖 2 注"
         }
       ]
     }
